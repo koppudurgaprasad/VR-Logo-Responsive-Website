@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.paragraph{
+    color: #959ead;
+    padding: 2px;
+}
+.copy-right{
+    color: #5a7184;
+}
+.line-style{
+    background-color: #5a7184;
+}
+.details{
+    font-size: 14px;
+    color: #959ead;
+    margin-bottom: 5px;
+}
+.contact-icons{
+    color: #959ead;
+}
+.heading{
+    color: #5a7184;
+    font-weight: bold;
+    font-size: 20px;
+}
+.description{
+    color: #959ead;
+}
+.icons{
+    background-color: #202b36;
+    border-radius: 40px;
+    color: #959ead;
+    width: 50px;
+    padding: 16px;
+}
+.icons-bg-container{
+    height: 50px;
+    margin: 16px;
+}
+.logo{
+    width: 60px;
+}
+.container-fluid{
+    background-color: #19232d;
+}
